@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mochamad Noval Alfarizal — Portofolio EKSIS 2026</title>
+  <meta name="description" content="Portofolio pribadi Mochamad Noval Alfarizal, mahasiswa Sistem Informasi dan peserta program EKSIS 2026 P3SI IMSISFO." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">Mochamad Noval Alfarizal</a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Ganti ke mode gelap" title="Ganti tema">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg id="theme-icon-sun" class="hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+        <button type="button" id="mobile-toggle" class="icon-btn mobile-only" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links">
+          <svg id="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg id="menu-icon-close" class="hidden" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Sistem Informasi · Angkatan 2024</span>
+          <h1>Junior Fullstack Developer &amp; IS Explorer</h1>
+          <p class="hero-subtitle">Portofolio pribadi dan dokumentasi proyek akademik Mochamad Noval Alfarizal untuk program EKSIS 2026 — Departemen P3SI IMSISFO.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Lihat Project</a>
+            <a href="#contact" class="link-arrow">Kirim Pesan <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="avatar-frame" role="img" aria-label="Monogram profil Mochamad Noval Alfarizal">
+            <span class="avatar-monogram">MN</span>
+            <span class="avatar-caption">EKSIS 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2>Tentang Saya</h2>
+          <p>Saya <strong>Mochamad Noval Alfarizal</strong>, mahasiswa Program Studi Sistem Informasi angkatan 2024 yang aktif mengeksplorasi pengembangan web fullstack, perancangan sistem informasi, analisis data, tata kelola TI, serta produksi multimedia digital.</p>
+          <p>Melalui program <strong>EKSIS 2026</strong> dari Departemen P3SI IMSISFO, website ini menjadi ruang ringkas untuk mendokumentasikan proyek nyata dari perkuliahan, organisasi, dan pengembangan layanan teknologi berbasis cloud.</p>
+        </div>
+        <div class="meta-card">
+          <div class="meta-item">
+            <span class="meta-label">Program Studi</span>
+            <span class="meta-value">Sistem Informasi (Angkatan 2024)</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Fokus Studi</span>
+            <span class="meta-value">Fullstack Web, Cloud Database &amp; Tata Kelola TI</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Program</span>
+            <span class="meta-value">EKSIS 2026 · P3SI IMSISFO</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Kontak Publik</span>
+            <span class="meta-value">novalalfarizaltester@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Keahlian &amp; Perkakas</h2>
+          <p>Kombinasi teknologi yang digunakan dalam pengerjaan proyek web, data, tata kelola TI, dan multimedia.</p>
+        </div>
+        <div class="skill-list">
+          <div class="skill-row">
+            <h3 class="skill-category">Frontend &amp; Web</h3>
+            <div class="tag-group">
+              <span class="tag">HTML5 Semantik</span>
+              <span class="tag">CSS3 Modern</span>
+              <span class="tag">Flexbox &amp; Grid</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">Vanilla JavaScript</span>
+              <span class="tag">DOM &amp; Web Storage</span>
+              <span class="tag">Next.js (Dasar)</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-category">Cloud Backend &amp; DB</h3>
+            <div class="tag-group">
+              <span class="tag">Supabase</span>
+              <span class="tag">PostgreSQL Cloud</span>
+              <span class="tag">Row Level Security</span>
+              <span class="tag">REST API</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Desain Relasional</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-category">Data, ML &amp; Tata Kelola TI</h3>
+            <div class="tag-group">
+              <span class="tag">Python</span>
+              <span class="tag">Google Colab / Jupyter</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">SPBE</span>
+              <span class="tag">COBIT</span>
+              <span class="tag">ITIL</span>
+              <span class="tag">ISO/IEC 38500</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3 class="skill-category">Workflow &amp; Multimedia</h3>
+            <div class="tag-group">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Vercel Deployment</span>
+              <span class="tag">Google Apps Script</span>
+              <span class="tag">Storyboard &amp; Animasi</span>
+              <span class="tag">Blender</span>
+              <span class="tag">AI-Assisted Workflow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <h2>Project Pilihan</h2>
+            <p>Kumpulan proyek pengembangan web, perancangan sistem, data mining, tata kelola TI, dan multimedia.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter kategori proyek" id="project-filters"></div>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kontak &amp; Buku Tamu</h2>
+          <p>Kirim pesan atau masukan langsung melalui formulir ini. Pesan terbaru tampil di buku tamu publik dengan email tersensor.</p>
+        </div>
+
+        <div id="contact-alert" class="alert hidden" role="status" aria-live="polite">
+          <span id="contact-alert-text"></span>
+          <button type="button" id="contact-alert-close" class="alert-close" aria-label="Tutup notifikasi">&times;</button>
+        </div>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-card" novalidate>
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" maxlength="100" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" maxlength="100" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <div class="label-row">
+                <label for="message">Isi Pesan</label>
+                <span id="char-count" class="char-count">0 / 1000</span>
+              </div>
+              <textarea id="message" name="message" rows="5" maxlength="1000" placeholder="Tulis pesan, pertanyaan, atau ajakan kolaborasi..." required></textarea>
+            </div>
+            <button type="submit" id="submit-btn" class="btn btn-primary btn-full">Kirim Pesan</button>
+          </form>
+
+          <div id="guestbook" class="guestbook-card">
+            <div class="guestbook-head">
+              <h3>Pesan Terbaru</h3>
+              <span id="data-mode-badge" class="mode-badge">Mode Lokal</span>
+            </div>
+            <div id="message-list" class="message-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Mochamad Noval Alfarizal</strong>
+        <span class="footer-sep">·</span>
+        <span>Program EKSIS 2026</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:novalalfarizaltester@gmail.com">Email</a>
+        <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="#hero">Kembali ke Atas ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="eyebrow"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Tutup detail proyek">&times;</button>
+      </div>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div class="modal-section">
+        <h4>Ringkasan &amp; Cakupan</h4>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>Teknologi &amp; Metode</h4>
+        <div id="modal-tags" class="tag-group"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
